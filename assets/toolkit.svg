@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 76" width="1000" height="76">
+<rect width="1000" height="76" fill="#fbf8f1"/>
+<g id="branch"><path d="M0 38H310M24 42H284M90 38Q152 10 189 38T271 38" fill="none" stroke="#826d49"/>
+<path d="M86 38Q54 3 23 14Q43 35 86 38M92 39Q53 69 29 60Q56 40 92 39M92 37Q113 6 139 12Q129 29 92 37M96 40Q114 65 149 62Q130 41 96 40" fill="#296047" stroke="#203827"/>
+<path d="M31 17L87 38 38 58M134 14L94 38 139 59" stroke="#dbce88" fill="none"/>
+<g transform="translate(90 38)"><ellipse transform="rotate(0)" cy="-10" rx="5" ry="9" fill="#315ba2" stroke="#472331" stroke-width=".8"/><ellipse transform="rotate(45)" cy="-10" rx="5" ry="9" fill="#315ba2" stroke="#472331" stroke-width=".8"/><ellipse transform="rotate(90)" cy="-10" rx="5" ry="9" fill="#315ba2" stroke="#472331" stroke-width=".8"/><ellipse transform="rotate(135)" cy="-10" rx="5" ry="9" fill="#315ba2" stroke="#472331" stroke-width=".8"/><ellipse transform="rotate(180)" cy="-10" rx="5" ry="9" fill="#315ba2" stroke="#472331" stroke-width=".8"/><ellipse transform="rotate(225)" cy="-10" rx="5" ry="9" fill="#315ba2" stroke="#472331" stroke-width=".8"/><ellipse transform="rotate(270)" cy="-10" rx="5" ry="9" fill="#315ba2" stroke="#472331" stroke-width=".8"/><ellipse transform="rotate(315)" cy="-10" rx="5" ry="9" fill="#315ba2" stroke="#472331" stroke-width=".8"/><circle r="6" fill="#e4ad3e" stroke="#251f1c"/></g><path d="M303 38l7 -6 7 6 -7 6z" fill="#315ba2"/></g>
+<use xlink:href="#branch" transform="translate(1000 0) scale(-1 1)"/>
+<text x="500" y="49" fill="#232f2b" text-anchor="middle" font-size="32" letter-spacing="4" font-family="Georgia,serif">TOOLKIT</text></svg>
